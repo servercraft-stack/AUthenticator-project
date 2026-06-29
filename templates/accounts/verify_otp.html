@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="otp-verification-wrapper">
+    <h2>Enter Verification Code</h2>
+    <p>We sent a 6-digit verification code to your email. Please type it below to activate your registration profile.</p>
+    
+    {% if messages %}
+        <div class="alert-container">
+            {% for message in messages %}
+                <p class="error-msg">{{ message }}</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+    
+    <form method="POST">
+        {% csrf_token %}
+        <input type="text" name="otp" placeholder="000000" autocomplete="off" required maxlength="6">
+        <button type="submit">Verify Code & Log In</button>
+    </form>
+</div>
+{% endblock %}
