@@ -1,0 +1,100 @@
+# ==============================================================================
+# Django & Python Core Configuration
+# ==============================================================================
+*.py[cod]
+__pycache__/
+*.so
+.Python
+build/
+.env
+auth
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================================================================
+# Environment Configuration & Sensitive Secrets (CRITICAL)
+# ==============================================================================
+# Protect private environment runtime parameters, secrets, and provider keys
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.secret
+*.pem
+*.key
+
+# Google OAuth credential files / downloaded client secrets
+client_secret*.json
+
+# ==============================================================================
+# Database Configuration & Local Stores
+# ==============================================================================
+# Local file-backed database models
+*.sqlite3
+*.sqlite3-journal
+
+# ==============================================================================
+# Media, Uploads, and Static File Assets
+# ==============================================================================
+# Local media directory for user-uploaded profile pictures/assets
+/media/
+
+# Collected static assets directory
+/static/
+
+# Static and Media roots generated during automated deployments
+staticfiles/
+mediafiles/
+auth/
+
+# ==============================================================================
+# Integrated Development Environments (IDEs) & Editors
+# ==============================================================================
+# JetBrains IDEs (PyCharm, WebStorm, etc.)
+.idea/
+
+# Visual Studio Code workspace assets
+.vscode/
+!.vscode/extensions.json
+.history/
+*.code-workspace
+.env
+
+# Text Editor Swap & Temp Files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==============================================================================
+# Logging, Diagnostics, and Audit Monitoring
+# ==============================================================================
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+.easy_audit/
+db.sqlite3
+db.sqlite3-journal.env
+db.sqlite3
+.env
+db.sqlite3
+.env
+db.sqlite3
